@@ -3,9 +3,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Organização Voluntariado - Inicio</title>
 </head>
 <body>
-    
+    <herader>
+        <h1>Quem Somos?</h1>
+        <nav>
+            <ul>
+                <li><a href="#missao">Missão</a></li>
+                <li><a href="#visao">Visão</a></li>
+                <li><a href="#valores">Valores</a></li>
+                <li><a href="#Cadastre-se">Cadastre-se</a></li>
+            </ul>
+            </nav>
+            <main>
+                <section>
+                    <h2>Nosso Foco</h2>
+                    <p>Somos uma Organização sem fundos lucrativos com intuito de cuidar dos animais abandonados.</p>
+                    <img src="imagens/animais abandonados.jpg" alt="Animais Abandonados">
+                </div>
+                </section>
+
+                <section class="signup-section">
+                    <h2>Cadastre-se</h2>
+                    <div class="sucess-message" id="SucessMensage">
+                        <p>Obrigado por se cadastrar como voluntário! Entraremos em contato em breve.</p>
+
+                 </div>
+            
+                 <form id="volunteerForm" onsubmit="handlesubmit(event)">
+                 <fieldset>
+                    <legend>Dados Pessoais</legend>
+                    <div class="form-group">
+                 
+                 <div class="form-group"> 
+                    <label for="name">Nome Completo:</label>
+                    <input type="text" id="nome" name="name" required>
+                 </div>
+                    
+                 <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                    <label for="phone">Telefone:</label>
+                    <input type="tel" id="phone" placeholder="(11)999999999" name="phone" required>
+                    </div>
+
+                    <div>
+                    <label for="idade">Idade</label>
+                    <input type="number" id="idade" name="idade" min="18" max="80" required><br><br>
+                    </div>
+                    </Fieldset>
+
+                    <FIELDSET>
+                    <legend>Disponibilidade para ser Voluntário</legend>
+                    <div classs="form-group">
+                    <label for="disponibilidade">Dias disponíveis para voluntariado:</label>    
+                        <select id="disponibilidade" name="disponibilidade" required>
+                            <option value="">Selecione</option>
+                            <option value="dias-semana">Dias de Semana</option>
+                            <option value="finais-semana">Finais de Semana</option>
+                            <option value="feriados">Feriados</option>
+                            <option value="qualquer-dia">Qualquer Dia</option>
+                            
+                        </select>
+                    </div>
+                </section>
+
+                    <section><h3>Fale Conosco:</h3>
+                        <adress>
+                            <p>Endereço: Av. Jose Andre de Moraes 1295</p>
+                            <p>Taboão da Serra</p>
+                            <p>Telefone: (11) 9.1234-5678</p>
+                            <p>Email: Organização@animal.com.br</p>
+                        </adress>
+                    </section>
+                    
+
+                </section>
+            </main>
+            <footer>
+                <p>&copy; 2025 Organização de proteção aos animais abandonados</p>
+            </footer>
+    </herader>
 </body>
 </html>

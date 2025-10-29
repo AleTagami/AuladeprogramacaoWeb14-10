@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #02fa55;
+    line-height: 1.6;
+    padding-top: 4.5rem; /* evita que o conteúdo fique atrás do header fixo */
+}
+
+header{
+    background: #29f8a2;
+    color: #fcfcfc;
+    padding: 1rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a{
+    color: #fcfcfc;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, opacity 0.3s;
+    opacity: 0.8;
+}
+
+nav a:hover,
+nav a:focus,
+nav a:active{
+    color: #000000;
+    opacity: 1;
+}
+
+nav a:focus{
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(41, 248, 162, 0.18);
+    border-radius: 4px;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+
+.hero{
+    background: url('hero-image.jpg') no-repeat center center/cover;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fcfcfc;
+    text-align: center;
+    padding: 0 2rem;
+}
